@@ -1,0 +1,60 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.app {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 350px;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.controls, .progress {
+  margin: 10px 0;
+}
+
+#questionBox {
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+#optionsList {
+  list-style: none;
+  padding: 0;
+}
+
+#optionsList li {
+  background: #e0e0e0;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#optionsList li:hover {
+  background: #d0d0d0;
+}
+
+button {
+  margin: 10px 5px;
+  padding: 10px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flashcard Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Flashcard Quiz</h1>
+    <div class="controls">
+      <select id="categorySelect">
+        <option value="math">Math</option>
+        <option value="science">Science</option>
+        <option value="history">History</option>
+      </select>
+      <button id="startBtn">Start Quiz</button>
+    </div>
+    <div id="quizArea" class="hidden">
+      <div id="questionBox"></div>
+      <ul id="optionsList"></ul>
+      <div class="progress">
+        <span id="progressText">Question 1</span>
+        <span id="scoreText">Score: 0</span>
+        <span id="timer">10</span>
+      </div>
+      <button id="nextBtn">Next</button>
+    </div>
+    <div id="resultArea" class="hidden">
+      <h2>Quiz Completed!</h2>
+      <p id="finalScore"></p>
+      <button id="restartBtn">Restart</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
